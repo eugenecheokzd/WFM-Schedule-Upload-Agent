@@ -1,0 +1,27 @@
+Task Type,Task ID,Task Name
+workstream,bea5d054-f6d7-4c7b-b609-0710fd67478f,-Tier 1
+workstream,a24e1c2d-85b6-4d18-bd8d-73417c835064,-Tier 2
+workstream,906776d1-0233-43fe-99ce-563585afa631,-Tier 3
+workstream,914da406-853d-47f1-8e48-b8f0b442a4c9,Billing
+workstream,4cfee31c-2eb5-4a69-9f7f-61de2a5c9224,Billing Emails
+workstream,ac50dd18-209d-4582-a95b-77e85fa1d39e,Chat - Tier 2
+workstream,bccb99de-86fc-4376-92a6-77320d1b7483,Messaging
+workstream,73fab3f1-d1d2-49f1-aa15-bc3d771b325e,Tier 4
+workstream,e7685413-30b2-4759-94b8-26c80918fec6,Voice
+multitask,86d56971-5ae2-46e6-9732-9c0e1e251074,Chat + Tickets
+multitask,00526eda-08ef-4ff8-9e1f-e69400c4ebb0,Tiers
+generalTask,a1387da7-dca6-4362-be73-f7d070b1665d,Away
+generalTask,a1d72766-c3f2-476e-b555-2793ac1c98a0,Back-office
+generalTask,a1388e65-5b50-47f3-abf2-7d8ee6af465f,Backlog
+generalTask,a1388da9-a7d0-4a93-bc71-20ae44c5b1d8,Lunch
+generalTask,a1387da7-dcb3-4a5b-b906-a35e24054e3e,Offline
+generalTask,a1387da7-d8db-456c-997f-fc7c5a2fbc9c,Online
+generalTask,a1387da7-dcae-4d03-a6f7-6ef448936807,Transfers only
+generalTask,a1a74cdf-42bf-40aa-9b90-86cd73be56f6,Youtube
+timeOff,39c2eee0-a42e-42ed-9173-012911d763e3,Child Care
+timeOff,15ec3a10-30a9-4a2b-bf79-5534058f1c3c,Personal Time
+timeOff,009c3ab4-8249-4310-bf7d-5afc20735050,Petar test
+timeOff,ed64a842-dcea-47a5-9327-5ed29d0ceb18,Public Holiday (EU)
+timeOff,d3e1b71f-d650-45ba-a7fb-f595e54969f8,Public Holiday (US)
+timeOff,9cebc9e2-bd9e-4d10-b502-37976de95fdc,Sick leave
+timeOff,fb74af0c-03a7-429f-b35e-a96539fb77c9,Vacation

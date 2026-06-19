@@ -1,0 +1,13 @@
+agentName,agentEmail,taskType,taskId,taskName,timeOffType,startTime,endTime
+Aaron Dutch,aaron.dutch@zendesk.com,workstream,a24e1c2d-85b6-4d18-bd8d-73417c835064,-Tier 2,,2026-06-23T09:00:00+08:00,2026-06-23T12:00:00+08:00
+Aaron Dutch,aaron.dutch@zendesk.com,generalTask,a1388da9-a7d0-4a93-bc71-20ae44c5b1d8,Lunch,,2026-06-23T12:00:00+08:00,2026-06-23T13:00:00+08:00
+Aaron Dutch,aaron.dutch@zendesk.com,workstream,a24e1c2d-85b6-4d18-bd8d-73417c835064,-Tier 2,,2026-06-23T13:00:00+08:00,2026-06-23T17:00:00+08:00
+Abbie Dockerill,abbie.dockerill@zendesk.com,workstream,bea5d054-f6d7-4c7b-b609-0710fd67478f,-Tier 1,,2026-06-23T14:00:00+08:00,2026-06-23T18:00:00+08:00
+Abbie Dockerill,abbie.dockerill@zendesk.com,generalTask,a1388da9-a7d0-4a93-bc71-20ae44c5b1d8,Lunch,,2026-06-23T18:00:00+08:00,2026-06-23T19:00:00+08:00
+Abbie Dockerill,abbie.dockerill@zendesk.com,workstream,bea5d054-f6d7-4c7b-b609-0710fd67478f,-Tier 1,,2026-06-23T19:00:00+08:00,2026-06-23T22:00:00+08:00
+Adam Stępień,adam.stepien@zendesk.com,workstream,914da406-853d-47f1-8e48-b8f0b442a4c9,Billing,,2026-06-23T09:00:00+08:00,2026-06-23T12:30:00+08:00
+Adam Stępień,adam.stepien@zendesk.com,generalTask,a1388da9-a7d0-4a93-bc71-20ae44c5b1d8,Lunch,,2026-06-23T12:30:00+08:00,2026-06-23T13:30:00+08:00
+Adam Stępień,adam.stepien@zendesk.com,workstream,914da406-853d-47f1-8e48-b8f0b442a4c9,Billing,,2026-06-23T13:30:00+08:00,2026-06-23T17:00:00+08:00
+Alex Nozoe,alex.nozoe@zendesk.com,workstream,bea5d054-f6d7-4c7b-b609-0710fd67478f,-Tier 1,,2026-06-24T08:00:00+08:00,2026-06-24T16:00:00+08:00
+Ajay Joshi,ajay.joshi@zendesk.com,workstream,a24e1c2d-85b6-4d18-bd8d-73417c835064,-Tier 2,,2026-06-24T09:00:00+08:00,2026-06-24T17:00:00+08:00
+Ana Jones,ana.jones@zendesk.com,workstream,906776d1-0233-43fe-99ce-563585afa631,-Tier 3,,2026-06-24T10:00:00+08:00,2026-06-24T18:00:00+08:00

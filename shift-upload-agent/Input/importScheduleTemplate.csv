@@ -1,0 +1,8 @@
+agentName,agentEmail,taskType,taskId,taskName,timeOffType,startTime,endTime
+"*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*","*example data below, delete before use*"
+StefÃn,stefan@tymeshift.com,workstream,bd3c6af5-46e3-4735-a79d-40a96ccc4998,Email - Billing,,2022-06-20T10:00:00+02:00,2022-06-20T16:45:00+02:00
+StefÃn,stefan@tymeshift.com,generalTask,96055,Lunch,,2022-06-20T16:45:00+02:00,2022-06-20T17:45:00+02:00
+StefÃn,stefan@tymeshift.com,workstream,3becccf2-5b29-4a71-86f2-525605b6c661,Email - Tier 2,,2022-06-20T17:45:00+02:00,2022-06-21T19:00:00+02:00
+Tiago Alves,tiago.alves@tymeshift.com,workstream,3becccf2-5b29-4a71-86f2-525605b6c661,Email - Tier 2,,2022-06-20T17:45:00+02:00,2022-06-22T19:00:00+02:00
+MJ Marques,mj.marques@tymeshift.com,timeOff,c26e619f-9f9b-4607-b9f9-59638c8feed4,Personal emergency,partial,2022-06-20T17:45:00+02:00,2022-06-20T19:00:00+02:00
+Stefan Lj.,stefan.lj@tymeshift.com,timeOff,b56e619f-9f9b-4607-b9f9-59638c8f12f2,Sick Leave,full-day,2022-06-20T00:00:00+02:00,2022-06-22T23:59:59+02:00
